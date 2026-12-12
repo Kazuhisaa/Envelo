@@ -206,7 +206,7 @@ To start the demo from zero: truncate the app tables (`TRUNCATE remittances, dec
 | `VELO_GAS_API_KEY` | Velo Gas Station Testnet key (`tg_test_...`) | velo-build.dev dashboard → Gas Station |
 | `VELO_GAS_BASE_URL` | Gas Station endpoint (default `https://www.velo-build.dev`) | Leave the default |
 | `GEMINI_API_KEY` | Key for the agent's decisions; unset = fallback rules | aistudio.google.com (free) |
-| `GEMINI_MODEL` | Model name (default `gemini-3.5-flash`, falls back to `gemini-3.5-flash-lite` when busy) | Leave the default |
+| `GEMINI_MODEL` | Model name (default `gemini-flash-lite-latest`, falls back to `gemini-3.1-flash-lite` when busy) | Leave the default |
 | `XLM_PHP_RATE` | PHP value of 1 XLM, e.g. `15.00` (required) | Your choice; the demo uses `15.00` |
 | `WEB_URL` | Web URL for Velo checkout redirects (default `http://localhost:3000`) | Your Vercel URL in production |
 | `NEXT_PUBLIC_SERVER_URL` | API base URL for the web app (default `http://localhost:8787`) | Your Railway URL in production |

@@ -3,6 +3,7 @@ import {
   applyHardRules,
   decideRemittance,
   fallbackDecision,
+  geminiModel,
   proportionalSplit,
   type RemittanceFacts,
   prioritizeSetAsides,
@@ -343,7 +344,7 @@ describe('decideRemittance with the model caller and fallback', () => {
     expect(decision.action).toBe('pay')
     expect(decision.amount).toBe(833333333n)
     expect(decision.reason).toBe('PhilHealth contribution envelope is fully funded and deadline is tomorrow.')
-    expect(decision.model).toBe('gemini-3.5-flash')
+    expect(decision.model).toBe(geminiModel())
   })
 
   test('uses fallback when the model fails or throws', async () => {
